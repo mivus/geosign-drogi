@@ -6,7 +6,8 @@ w danym mieście działa bez internetu i bez czekania na serwery OpenStreetMap.
 
 | Plik | Miasto | Zasięg |
 |---|---|---|
-| drogi-bydgoszcz.json | Bydgoszcz | ~1,8 km od centrum |
+| drogi-bydgoszcz.json | Bydgoszcz (centrum) | ~1,8 km od centrum |
+| drogi-bydgoszcz-fordon.json | Bydgoszcz (Fordon) | ~3,6 km od centrum dzielnicy |
 | drogi-gdansk.json | Gdańsk | ~1,2 km |
 | drogi-krakow.json | Kraków | ~1,2 km |
 | drogi-lodz.json | Łódź | ~1,3 km |
